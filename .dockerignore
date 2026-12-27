@@ -1,0 +1,9 @@
+.git
+.DS_Store
+build
+website/node_modules
+website/src
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
